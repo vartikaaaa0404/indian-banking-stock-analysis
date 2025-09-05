@@ -1,0 +1,58 @@
+{
+  "sentiment_momentum_3d": {
+    "description": "3-day change in sentiment score",
+    "calculation": "mean_sentiment.diff(3)",
+    "interpretation": "Positive = improving sentiment, Negative = deteriorating sentiment",
+    "data_source": "Sentiment",
+    "frequency": "Daily",
+    "stability": "High"
+  },
+  "sentiment_acceleration": {
+    "description": "Rate of change in sentiment momentum",
+    "calculation": "sentiment_momentum_3d.diff(1)",
+    "interpretation": "Positive = accelerating positive sentiment",
+    "data_source": "Sentiment",
+    "frequency": "Daily",
+    "stability": "Medium"
+  },
+  "sentiment_volatility_ratio": {
+    "description": "Current sentiment volatility vs historical average",
+    "calculation": "sentiment_vol_20d / sentiment_vol_60d",
+    "interpretation": ">1 = higher volatility than normal",
+    "data_source": "Sentiment",
+    "frequency": "Daily",
+    "stability": "High"
+  },
+  "sentiment_vol_interaction": {
+    "description": "Interaction between sentiment and market volatility",
+    "calculation": "mean_sentiment * volatility_30",
+    "interpretation": "Combined effect of sentiment and volatility",
+    "data_source": "Cross-domain",
+    "frequency": "Daily",
+    "stability": "High"
+  },
+  "sentiment_price_correlation_30d": {
+    "description": "30-day rolling correlation between sentiment and price",
+    "calculation": "rolling_corr(mean_sentiment, close, 30)",
+    "interpretation": "Positive = sentiment and price move together",
+    "data_source": "Cross-domain",
+    "frequency": "Daily",
+    "stability": "Medium"
+  },
+  "bank_sentiment_vs_sector": {
+    "description": "Individual bank sentiment vs sector average",
+    "calculation": "bank_sentiment - sector_sentiment_mean",
+    "interpretation": "Positive = bank outperforming sector sentiment",
+    "data_source": "Sector",
+    "frequency": "Daily",
+    "stability": "High"
+  },
+  "sentiment_leadership": {
+    "description": "Binary indicator for sentiment leadership",
+    "calculation": "bank_sentiment_rank > 0.75",
+    "interpretation": "1 = leading sector sentiment, 0 = following",
+    "data_source": "Sector",
+    "frequency": "Daily",
+    "stability": "Medium"
+  }
+}

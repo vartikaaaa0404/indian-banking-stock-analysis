@@ -1,0 +1,61 @@
+PHASE 1: SENTIMENT ANALYSIS & DATA INTEGRATION - SUMMARY REPORT
+======================================================================
+Generated on: 2025-09-05 17:45:19
+
+📰 NEWS ANALYSIS SUMMARY
+------------------------------
+Total news articles processed: 400
+Banks covered: INDUSINDBK, KOTAKBANK, IDBI, IOB
+Date range: 2025-02-10 08:00:00 to 2025-09-01 06:44:53
+Average sentiment score: 0.135
+Sentiment distribution:
+  - Positive: 187 articles (46.8%)
+  - Neutral: 158 articles (39.5%)
+  - Negative: 55 articles (13.8%)
+
+🔗 DATA INTEGRATION SUMMARY
+------------------------------
+Total integrated records: 9872
+Banks: IDBI, INDUSINDBK, IOB, KOTAKBANK
+Date range: 2015-08-26 00:00:00 to 2025-08-26 00:00:00
+Total features: 43
+Records with sentiment data: 0
+Sentiment coverage: 0.0%
+
+📊 FEATURE SUMMARY
+------------------------------
+Stock/Technical features: 11
+Sentiment features: 19
+News volume features: 6
+
+🔍 DATA QUALITY SUMMARY
+------------------------------
+⚠️ Missing data detected:
+  - sma_20: 76 missing values
+  - rsi_14: 52 missing values
+  - daily_return: 4 missing values
+  - volatility_30: 120 missing values
+  - total_positive_keywords: 9872 missing values
+  - total_negative_keywords: 9872 missing values
+  - price_change_1d: 4 missing values
+
+🏦 BANK COVERAGE SUMMARY
+------------------------------
+IDBI: 2468 records, 0 with sentiment data
+INDUSINDBK: 2468 records, 0 with sentiment data
+IOB: 2468 records, 0 with sentiment data
+KOTAKBANK: 2468 records, 0 with sentiment data
+
+🚀 NEXT STEPS
+------------------------------
+Phase 1 completed successfully! Ready for:
+  - Phase 2: Machine Learning Model Development
+  - Phase 3: Model Training and Validation
+  - Phase 4: Prediction and Trading Strategy
+
+The integrated dataset is ready for machine learning with:
+  - Technical indicators (SMA, RSI, volatility)
+  - Sentiment scores (VADER, TextBlob, composite)
+  - Rolling sentiment features (3d, 7d, 14d)
+  - News volume indicators
+  - Sentiment-momentum features

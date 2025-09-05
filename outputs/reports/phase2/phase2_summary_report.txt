@@ -1,0 +1,73 @@
+PHASE 2: ADVANCED FEATURE ENGINEERING - SUMMARY REPORT
+======================================================================
+Generated on: 2025-09-05 18:07:48
+
+📊 ENHANCED DATASET SUMMARY
+------------------------------
+Total records: 9872
+Total features: 53
+Banks covered: INDUSINDBK, KOTAKBANK, IDBI, IOB
+Date range: 2015-08-26 00:00:00 to 2025-08-26 00:00:00
+
+🔧 FEATURE CATEGORIES SUMMARY
+------------------------------
+Sentiment Dynamics: ['sentiment_momentum_3d', 'sentiment_momentum_7d', 'sentiment_momentum_14d', 'sentiment_acceleration', 'sentiment_volatility_ratio', 'sentiment_trend_strength', 'sentiment_regime_change', 'sentiment_mean_reversion', 'sentiment_momentum_3d', 'sentiment_momentum_7d', 'sentiment_momentum_14d', 'sentiment_acceleration', 'sentiment_volatility_ratio', 'sentiment_trend_strength', 'sentiment_regime_change', 'sentiment_mean_reversion', 'sentiment_momentum_3d', 'sentiment_momentum_7d', 'sentiment_momentum_14d', 'sentiment_acceleration', 'sentiment_volatility_ratio', 'sentiment_trend_strength', 'sentiment_regime_change', 'sentiment_mean_reversion', 'sentiment_momentum_3d', 'sentiment_momentum_7d', 'sentiment_momentum_14d', 'sentiment_acceleration', 'sentiment_volatility_ratio', 'sentiment_trend_strength', 'sentiment_regime_change', 'sentiment_mean_reversion'] features
+News Volume Metrics: ['news_volume_zscore', 'news_volume_spike', 'news_volume_drought', 'keyword_density_ratio', 'news_volume_momentum_3d', 'news_volume_momentum_7d', 'news_volume_volatility', 'weekend_news_carryover', 'news_volume_zscore', 'news_volume_spike', 'news_volume_drought', 'keyword_density_ratio', 'news_volume_momentum_3d', 'news_volume_momentum_7d', 'news_volume_volatility', 'weekend_news_carryover', 'news_volume_zscore', 'news_volume_spike', 'news_volume_drought', 'keyword_density_ratio', 'news_volume_momentum_3d', 'news_volume_momentum_7d', 'news_volume_volatility', 'weekend_news_carryover', 'news_volume_zscore', 'news_volume_spike', 'news_volume_drought', 'keyword_density_ratio', 'news_volume_momentum_3d', 'news_volume_momentum_7d', 'news_volume_volatility', 'weekend_news_carryover'] features
+Temporal Patterns: ['day_of_week', 'is_monday', 'is_friday', 'is_weekend', 'month', 'quarter', 'earnings_season', 'is_month_end', 'is_year_end', 'sentiment_dow_deviation', 'weekend_sentiment_decay', 'day_of_week', 'is_monday', 'is_friday', 'is_weekend', 'month', 'quarter', 'earnings_season', 'is_month_end', 'is_year_end', 'sentiment_dow_deviation', 'weekend_sentiment_decay', 'day_of_week', 'is_monday', 'is_friday', 'is_weekend', 'month', 'quarter', 'earnings_season', 'is_month_end', 'is_year_end', 'sentiment_dow_deviation', 'weekend_sentiment_decay', 'day_of_week', 'is_monday', 'is_friday', 'is_weekend', 'month', 'quarter', 'earnings_season', 'is_month_end', 'is_year_end', 'sentiment_dow_deviation', 'weekend_sentiment_decay'] features
+Cross Domain: ['sentiment_vol_interaction', 'high_vol_sentiment_impact', 'low_vol_sentiment_amplification', 'sentiment_vol_correlation_30d', 'sentiment_rsi_interaction', 'rsi_extreme_sentiment', 'sentiment_price_correlation_30d', 'sentiment_price_divergence', 'news_during_volatility_spike', 'sentiment_during_price_drops', 'sentiment_vol_interaction', 'high_vol_sentiment_impact', 'low_vol_sentiment_amplification', 'sentiment_vol_correlation_30d', 'sentiment_rsi_interaction', 'rsi_extreme_sentiment', 'sentiment_price_correlation_30d', 'sentiment_price_divergence', 'news_during_volatility_spike', 'sentiment_during_price_drops', 'sentiment_vol_interaction', 'high_vol_sentiment_impact', 'low_vol_sentiment_amplification', 'sentiment_vol_correlation_30d', 'sentiment_rsi_interaction', 'rsi_extreme_sentiment', 'sentiment_price_correlation_30d', 'sentiment_price_divergence', 'news_during_volatility_spike', 'sentiment_during_price_drops', 'sentiment_vol_interaction', 'high_vol_sentiment_impact', 'low_vol_sentiment_amplification', 'sentiment_vol_correlation_30d', 'sentiment_rsi_interaction', 'rsi_extreme_sentiment', 'sentiment_price_correlation_30d', 'sentiment_price_divergence', 'news_during_volatility_spike', 'sentiment_during_price_drops'] features
+Sector Features: ['sector_sentiment_mean', 'sector_sentiment_std', 'sector_sentiment_min', 'sector_sentiment_max', 'bank_sentiment_vs_sector', 'bank_sentiment_rank', 'sentiment_leadership', 'sector_sentiment_momentum', 'bank_news_share', 'sentiment_contagion_score', 'sector_sentiment_mean', 'sector_sentiment_std', 'sector_sentiment_min', 'sector_sentiment_max', 'bank_sentiment_vs_sector', 'bank_sentiment_rank', 'sentiment_leadership', 'sector_sentiment_momentum', 'bank_news_share', 'sentiment_contagion_score', 'sector_sentiment_mean', 'sector_sentiment_std', 'sector_sentiment_min', 'sector_sentiment_max', 'bank_sentiment_vs_sector', 'bank_sentiment_rank', 'sentiment_leadership', 'sector_sentiment_momentum', 'bank_news_share', 'sentiment_contagion_score', 'sector_sentiment_mean', 'sector_sentiment_std', 'sector_sentiment_min', 'sector_sentiment_max', 'bank_sentiment_vs_sector', 'bank_sentiment_rank', 'sentiment_leadership', 'sector_sentiment_momentum', 'bank_news_share', 'sentiment_contagion_score'] features
+Market Context: ['market_avg_price', 'market_price_std', 'market_volatility', 'market_sentiment', 'is_bull_market', 'is_bear_market', 'is_sideways_market', 'bull_market_sentiment', 'bear_market_sentiment', 'sideways_market_sentiment', 'market_stress_level', 'high_stress_sentiment', 'bank_vs_market_return', 'market_avg_price', 'market_price_std', 'market_volatility', 'market_sentiment', 'is_bull_market', 'is_bear_market', 'is_sideways_market', 'bull_market_sentiment', 'bear_market_sentiment', 'sideways_market_sentiment', 'market_stress_level', 'high_stress_sentiment', 'bank_vs_market_return', 'market_avg_price', 'market_price_std', 'market_volatility', 'market_sentiment', 'is_bull_market', 'is_bear_market', 'is_sideways_market', 'bull_market_sentiment', 'bear_market_sentiment', 'sideways_market_sentiment', 'market_stress_level', 'high_stress_sentiment', 'bank_vs_market_return', 'market_avg_price', 'market_price_std', 'market_volatility', 'market_sentiment', 'is_bull_market', 'is_bear_market', 'is_sideways_market', 'bull_market_sentiment', 'bear_market_sentiment', 'sideways_market_sentiment', 'market_stress_level', 'high_stress_sentiment', 'bank_vs_market_return'] features
+
+🏆 TOP 10 MOST IMPORTANT FEATURES
+------------------------------
+price_change_1d: 6.4562 (other)
+bank_vs_market_return: 0.4653 (market_context)
+sma_20: 0.1015 (other)
+volatility_30: 0.0782 (other)
+market_volatility: 0.0609 (market_context)
+market_price_std: 0.0417 (market_context)
+rsi_14: 0.0379 (other)
+market_avg_price: 0.0275 (market_context)
+market_stress_level: 0.0178 (market_context)
+is_bull_market: 0.0168 (market_context)
+
+🔍 DATA QUALITY SUMMARY
+------------------------------
+⚠️ Missing data detected:
+  - daily_return: 4 missing values
+  - price_change_1d: 4 missing values
+  - bank_vs_market_return: 4 missing values
+  - sma_20: 76 missing values
+  - volatility_30: 120 missing values
+  - market_volatility: 120 missing values
+  - rsi_14: 52 missing values
+  - market_stress_level: 356 missing values
+  - market_trend_20d: 76 missing values
+
+🎯 FEATURE ENGINEERING ACHIEVEMENTS
+------------------------------
+✅ Sentiment Dynamics: Advanced momentum and acceleration features
+✅ News Volume Metrics: Z-scores, spikes, and quality indicators
+✅ Temporal Patterns: Day-of-week, seasonal, and calendar effects
+✅ Cross-Domain Features: Sentiment × Technical interactions
+✅ Sector Features: Bank vs sector sentiment analysis
+✅ Market Context: Regime detection and stress indicators
+✅ Feature Selection: Top 50 features selected based on importance
+
+🚀 NEXT STEPS
+------------------------------
+Phase 2 completed successfully! Ready for:
+  - Phase 3: Machine Learning Model Development
+  - Model Training with enhanced feature set
+  - Feature importance analysis and model interpretation
+
+The enhanced feature matrix is ready for:
+  - Traditional ML models (Random Forest, XGBoost)
+  - Deep learning models (LSTM, Transformer)
+  - Ensemble methods combining multiple approaches
+
+Key advantages of the enhanced feature set:
+  - Rich sentiment dynamics capturing market psychology
+  - Cross-domain interactions revealing complex relationships
+  - Sector-wide features for relative performance analysis
+  - Market regime awareness for adaptive modeling
