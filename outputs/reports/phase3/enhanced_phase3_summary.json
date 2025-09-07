@@ -1,0 +1,31 @@
+{
+  "phase": "Enhanced Phase 3: LSTM Model Training with Balanced Classes",
+  "timestamp": "2025-09-06T11:56:41.272760",
+  "thresholds": {
+    "buy_threshold": 0.005,
+    "sell_threshold": -0.005,
+    "hold_range": "-0.5% to 0.5%"
+  },
+  "data_info": {
+    "total_sequences": 9748,
+    "sequence_length": 30,
+    "num_features": 47,
+    "num_classes": 3,
+    "banks_processed": [
+      "IDBI",
+      "IOB",
+      "INDUSINDBK",
+      "KOTAKBANK"
+    ]
+  },
+  "class_distribution": {
+    "sell": 746,
+    "hold": 516,
+    "buy": 688
+  },
+  "enhanced_model": {
+    "accuracy": 0.3635897435897436,
+    "avg_confidence": 0.3842881917953491,
+    "class_weights_used": true
+  }
+}

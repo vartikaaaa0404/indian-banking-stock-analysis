@@ -1,0 +1,16 @@
+{
+  "phase": "Phase 3: Simple LSTM Model Training",
+  "timestamp": "2025-09-06T09:27:42.690084",
+  "data_info": {
+    "total_sequences": 9748,
+    "sequence_length": 30,
+    "num_features": 47,
+    "num_classes": 3,
+    "banks_processed": []
+  },
+  "combined_model": {
+    "accuracy": 0.7466666666666667,
+    "avg_confidence": 0.7359653115272522
+  },
+  "bank_models": {}
+}
